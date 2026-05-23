@@ -1,0 +1,6 @@
+{
+  "name": "Chess Mind",
+  "description": "A minimal, modern chess app to play with friends in person, via a local backend network, and against smart bots or conversational Gemini AI opponents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
